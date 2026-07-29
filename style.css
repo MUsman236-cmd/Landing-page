@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' sans-serif;
+}
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(back-image.png);
+    background-position: center;
+    background-size: cover;
+    padding: 10px 10%;
+    overflow: hidden;
+}
+nav{
+    display: flex;
+    padding: 10px 0;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo{
+    width: 100px;
+    
+ }
+
+nav ul li{
+    display: inline-flex;
+    list-style: none;
+    margin: 10px 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.login-btn{
+    text-decoration: none;
+    color: #333;
+    margin-right:  15px;
+    font-weight: 500;
+}
+.btn{
+    text-decoration: none;
+    text-decoration: none;
+    padding: 8px 20px;
+    color: #fff;
+    background: linear-gradient(45deg, #df4881, #c430d7);
+    font-size: 14px;
+    border-radius: 30px;
+    border-top-right-radius:0;
+    transition: 0.5s;
+}
+.content{
+    margin-top: 100px;
+    max-width: 600px;
+}
+.content h1{
+    font-size: 60px;
+    line-height: 70px;
+    color: #222;
+    animation-delay: 0.5s;
+}
+.content p{
+    font-size: 16px;
+    color: #333;
+    margin: 20px 0 30px;
+    line-height: 25px;
+    animation-delay: 1s
+}
+.content .btn{
+    padding: 10px 30px;
+    font-size: 16px;
+    animation-delay: 1.5s;
+}
+.btn:hover{
+    border-top-right-radius: 30px;
+    background: linear-gradient(45deg, #c430d7, #df4881);
+}
+.image{
+    width: 480px;
+    position: absolute;
+    bottom: 0%;
+    right: 10%;
+}
+.image.anim{
+    animation-delay: 1.6s;
+}
+
+.anim{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: moveUp 0.5s ease forwards;
+}
+@keyframes moveUp{
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
